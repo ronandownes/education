@@ -1,6 +1,6 @@
 ---
 layout: doc
-title: Well Connected Education Manifesto
+title: Well Connected Educational Manifesto
 eyebrow: RONAN DOWNES
 intro: Professional competencies and educational perspectives for the AI era.
 ---
