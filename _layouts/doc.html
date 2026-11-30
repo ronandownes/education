@@ -11,12 +11,12 @@
   <link rel="stylesheet" href="{{ '/assets/cm-audio.css' | relative_url }}?v={{ site.github.build_revision }}">
   {% if page.class_map %}<link rel="stylesheet" href="{{ '/assets/class-map.css' | relative_url }}?v={{ site.github.build_revision }}">{% endif %}
   <style>
-    .topnav>.education-domain{flex:1 1 0;min-width:0;grid-template-columns:minmax(0,1fr) 26px}
-    .topnav>.education-domain>.navlabel{font-size:.88rem;line-height:1.25;padding:8px 5px 8px 10px}
-    .topnav>.education-domain>.navtoggle{display:block!important;font-size:.8rem;padding:0 5px;min-width:26px}
-    .topnav>.education-domain>.dropmenu{width:260px}
-    .topnav>.education-domain>.navtoggle:focus-visible,.topnav>.education-domain>.navlabel:focus-visible{outline:2px solid #185abc;outline-offset:-3px}
-    @media(max-width:1400px){.topnav>.education-domain{flex:0 0 auto;width:100%;grid-template-columns:minmax(0,1fr) 46px}.topnav>.education-domain>.navlabel{padding:8px 12px;font-size:.95rem}.topnav>.education-domain>.dropmenu{width:100%}}
+    .topnav>.education-domain{flex:1 1 0;min-width:0;grid-template-columns:minmax(0,1fr)}
+    .topnav>.education-domain>.navlabel{font:inherit;font-size:.88rem;font-weight:700;line-height:1.25;padding:8px 12px;width:100%}
+    .topnav>.education-domain>.dropmenu{width:260px;display:none}
+    .topnav>.education-domain.is-open>.dropmenu{display:block}
+    .topnav>.education-domain>.navlabel:focus-visible{outline:2px solid #185abc;outline-offset:-3px}
+    @media(max-width:1400px){.topnav>.education-domain{flex:0 0 auto;width:100%;grid-template-columns:minmax(0,1fr)}.topnav>.education-domain>.navlabel{padding:8px 12px;font-size:.95rem}.topnav>.education-domain>.dropmenu{width:100%}}
   </style>
 </head>
 <body>
@@ -27,9 +27,8 @@
     </button>
     <nav class="topnav" id="mainNav" aria-label="Main navigation">
       <div class="navitem education-domain" data-static-menu>
-        <a class="navlabel" href="{{ '/domains/teaching.html' | relative_url }}"><span>Teaching, Learning and Assessment</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Teaching, Learning and Assessment menu">▾</button>
-        <div class="dropmenu">
+        <button class="navlabel" type="button" data-nav-toggle aria-expanded="false" aria-controls="domain-menu-teaching"><span>Teaching, Learning and Assessment</span></button>
+        <div class="dropmenu" id="domain-menu-teaching">
           <a href="{{ '/domains/teaching.html' | relative_url }}#themes">Themes</a>
           <a href="{{ '/domains/teaching.html' | relative_url }}#knowledge">Professional knowledge</a>
           <a href="{{ '/domains/teaching.html' | relative_url }}#examples">Practical examples</a>
@@ -37,9 +36,8 @@
         </div>
       </div>
       <div class="navitem education-domain" data-static-menu>
-        <a class="navlabel" href="{{ '/domains/relationships.html' | relative_url }}"><span>Relationships and Communication</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Relationships and Communication menu">▾</button>
-        <div class="dropmenu">
+        <button class="navlabel" type="button" data-nav-toggle aria-expanded="false" aria-controls="domain-menu-relationships"><span>Relationships and Communication</span></button>
+        <div class="dropmenu" id="domain-menu-relationships">
           <a href="{{ '/domains/relationships.html' | relative_url }}#themes">Themes</a>
           <a href="{{ '/domains/relationships.html' | relative_url }}#knowledge">Professional knowledge</a>
           <a href="{{ '/domains/relationships.html' | relative_url }}#examples">Practical examples</a>
@@ -47,9 +45,8 @@
         </div>
       </div>
       <div class="navitem education-domain" data-static-menu>
-        <a class="navlabel" href="{{ '/domains/inclusion.html' | relative_url }}"><span>Inclusion and Differentiation</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Inclusion and Differentiation menu">▾</button>
-        <div class="dropmenu">
+        <button class="navlabel" type="button" data-nav-toggle aria-expanded="false" aria-controls="domain-menu-inclusion"><span>Inclusion and Differentiation</span></button>
+        <div class="dropmenu" id="domain-menu-inclusion">
           <a href="{{ '/domains/inclusion.html' | relative_url }}#themes">Themes</a>
           <a href="{{ '/domains/inclusion.html' | relative_url }}#knowledge">Professional knowledge</a>
           <a href="{{ '/domains/inclusion.html' | relative_url }}#examples">Practical examples</a>
@@ -59,9 +56,8 @@
         </div>
       </div>
       <div class="navitem education-domain nav-right" data-static-menu>
-        <a class="navlabel" href="{{ '/domains/school.html' | relative_url }}"><span>Whole-School Contribution</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Whole-School Contribution menu">▾</button>
-        <div class="dropmenu">
+        <button class="navlabel" type="button" data-nav-toggle aria-expanded="false" aria-controls="domain-menu-school"><span>Whole-School Contribution</span></button>
+        <div class="dropmenu" id="domain-menu-school">
           <a href="{{ '/domains/school.html' | relative_url }}#themes">Themes</a>
           <a href="{{ '/domains/school.html' | relative_url }}#knowledge">Professional knowledge</a>
           <a href="{{ '/domains/school.html' | relative_url }}#examples">Practical examples</a>
@@ -69,9 +65,8 @@
         </div>
       </div>
       <div class="navitem education-domain nav-right" data-static-menu>
-        <a class="navlabel" href="{{ '/domains/professional.html' | relative_url }}"><span>Professional Practice and Development</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Professional Practice and Development menu">▾</button>
-        <div class="dropmenu">
+        <button class="navlabel" type="button" data-nav-toggle aria-expanded="false" aria-controls="domain-menu-professional"><span>Professional Practice and Development</span></button>
+        <div class="dropmenu" id="domain-menu-professional">
           <a href="{{ '/domains/professional.html' | relative_url }}#themes">Themes</a>
           <a href="{{ '/domains/professional.html' | relative_url }}#knowledge">Professional knowledge</a>
           <a href="{{ '/domains/professional.html' | relative_url }}#examples">Practical examples</a>
