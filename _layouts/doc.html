@@ -10,6 +10,14 @@
   <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}?v={{ site.github.build_revision }}">
   <link rel="stylesheet" href="{{ '/assets/cm-audio.css' | relative_url }}?v={{ site.github.build_revision }}">
   {% if page.class_map %}<link rel="stylesheet" href="{{ '/assets/class-map.css' | relative_url }}?v={{ site.github.build_revision }}">{% endif %}
+  <style>
+    .topnav>.education-domain{flex:1 1 0;min-width:0;grid-template-columns:minmax(0,1fr) 26px}
+    .topnav>.education-domain>.navlabel{font-size:.88rem;line-height:1.25;padding:8px 5px 8px 10px}
+    .topnav>.education-domain>.navtoggle{display:block!important;font-size:.8rem;padding:0 5px;min-width:26px}
+    .topnav>.education-domain>.dropmenu{width:260px}
+    .topnav>.education-domain>.navtoggle:focus-visible,.topnav>.education-domain>.navlabel:focus-visible{outline:2px solid #185abc;outline-offset:-3px}
+    @media(max-width:1400px){.topnav>.education-domain{flex:0 0 auto;width:100%;grid-template-columns:minmax(0,1fr) 46px}.topnav>.education-domain>.navlabel{padding:8px 12px;font-size:.95rem}.topnav>.education-domain>.dropmenu{width:100%}}
+  </style>
 </head>
 <body>
   <header class="topbar">
@@ -18,57 +26,56 @@
       <span class="mobile-nav-icon" aria-hidden="true"></span>
     </button>
     <nav class="topnav" id="mainNav" aria-label="Main navigation">
-      <div class="navitem nav-stories nav-menu-only">
-        <a class="navlabel" href="{{ '/stories.html' | relative_url }}"><span>Stories</span></a>
-      </div>
-      <div class="navitem nav-interview-domain nav-domain-1">
-        <a class="navlabel" href="{{ '/teaching-pedagogy.html' | relative_url }}"><span>Teaching &amp; Learning</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Teaching and Learning questions">▾</button>
-        <div class="dropmenu"></div>
-      </div>
-      <div class="navitem nav-interview-domain nav-domain-2">
-        <a class="navlabel" href="{{ '/classroom-relationships.html' | relative_url }}"><span>Classroom Management</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Classroom Management questions">▾</button>
-        <div class="dropmenu"></div>
-      </div>
-      <div class="navitem nav-interview-domain nav-domain-3">
-        <a class="navlabel" href="{{ '/inclusion-support.html' | relative_url }}"><span>Inclusion &amp; SEN/AEN</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Inclusion and SEN/AEN questions">▾</button>
-        <div class="dropmenu"></div>
-      </div>
-      <div class="navitem nav-interview-domain nav-domain-4">
-        <a class="navlabel" href="{{ '/differentiation-accessibility.html' | relative_url }}"><span>Differentiation</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Differentiation questions">▾</button>
-        <div class="dropmenu"></div>
-      </div>
-      <div class="navitem nav-interview-domain nav-domain-5">
-        <a class="navlabel" href="{{ '/assessment-curriculum.html' | relative_url }}"><span>Assessment &amp; Feedback</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Assessment and Feedback questions">▾</button>
-        <div class="dropmenu"></div>
-      </div>
-      <div class="navitem nav-interview-domain nav-domain-6">
-        <a class="navlabel" href="{{ '/planning-curriculum.html' | relative_url }}"><span>Planning &amp; Curriculum</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Planning and Curriculum questions">▾</button>
-        <div class="dropmenu"></div>
-      </div>
-      <div class="navitem nav-interview-domain nav-domain-7">
-        <a class="navlabel" href="{{ '/collaboration-leadership.html' | relative_url }}"><span>Relationships &amp; Collaboration</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Relationships and Collaboration questions">▾</button>
-        <div class="dropmenu"></div>
-      </div>
-      <div class="navitem nav-interview-domain nav-domain-8">
-        <a class="navlabel" href="{{ '/ethos-professionalism.html' | relative_url }}"><span>Professionalism &amp; Ethos</span></a>
-        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Professionalism and Ethos questions">▾</button>
-        <div class="dropmenu"></div>
-      </div>
-      <div class="navitem nav-misc nav-right">
-        <button class="navlabel" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Miscellaneous menu"><span>Miscellaneous</span></button>
+      <div class="navitem education-domain" data-static-menu>
+        <a class="navlabel" href="{{ '/domains/teaching.html' | relative_url }}"><span>Teaching, Learning and Assessment</span></a>
+        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Teaching, Learning and Assessment menu">▾</button>
         <div class="dropmenu">
-          <a href="{{ '/subjects.html' | relative_url }}">Subjects</a>
-          <a href="{{ '/resources.html' | relative_url }}">Resources</a>
-          <a href="{{ '/content/profiles.html' | relative_url }}">Profiles</a>
-          <a href="{{ '/teaching/class-profiles.html' | relative_url }}">Class Profiles</a>
-          <a href="{{ '/planning/schemes-of-work.html' | relative_url }}">Plans</a>
+          <a href="{{ '/domains/teaching.html' | relative_url }}#themes">Themes</a>
+          <a href="{{ '/domains/teaching.html' | relative_url }}#knowledge">Professional knowledge</a>
+          <a href="{{ '/domains/teaching.html' | relative_url }}#examples">Practical examples</a>
+          <a href="{{ '/domains/teaching.html' | relative_url }}#questions">Interview questions</a>
+        </div>
+      </div>
+      <div class="navitem education-domain" data-static-menu>
+        <a class="navlabel" href="{{ '/domains/relationships.html' | relative_url }}"><span>Relationships and Communication</span></a>
+        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Relationships and Communication menu">▾</button>
+        <div class="dropmenu">
+          <a href="{{ '/domains/relationships.html' | relative_url }}#themes">Themes</a>
+          <a href="{{ '/domains/relationships.html' | relative_url }}#knowledge">Professional knowledge</a>
+          <a href="{{ '/domains/relationships.html' | relative_url }}#examples">Practical examples</a>
+          <a href="{{ '/domains/relationships.html' | relative_url }}#questions">Interview questions</a>
+        </div>
+      </div>
+      <div class="navitem education-domain" data-static-menu>
+        <a class="navlabel" href="{{ '/domains/inclusion.html' | relative_url }}"><span>Inclusion and Differentiation</span></a>
+        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Inclusion and Differentiation menu">▾</button>
+        <div class="dropmenu">
+          <a href="{{ '/domains/inclusion.html' | relative_url }}#themes">Themes</a>
+          <a href="{{ '/domains/inclusion.html' | relative_url }}#knowledge">Professional knowledge</a>
+          <a href="{{ '/domains/inclusion.html' | relative_url }}#examples">Practical examples</a>
+          <a href="{{ '/domains/inclusion.html' | relative_url }}#questions">Interview questions</a>
+          <span class="dropmenu-heading">Featured theme</span>
+          <a href="{{ '/sen/dyslexia.html' | relative_url }}">Dyslexia</a>
+        </div>
+      </div>
+      <div class="navitem education-domain nav-right" data-static-menu>
+        <a class="navlabel" href="{{ '/domains/school.html' | relative_url }}"><span>Whole-School Contribution</span></a>
+        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Whole-School Contribution menu">▾</button>
+        <div class="dropmenu">
+          <a href="{{ '/domains/school.html' | relative_url }}#themes">Themes</a>
+          <a href="{{ '/domains/school.html' | relative_url }}#knowledge">Professional knowledge</a>
+          <a href="{{ '/domains/school.html' | relative_url }}#examples">Practical examples</a>
+          <a href="{{ '/domains/school.html' | relative_url }}#questions">Interview questions</a>
+        </div>
+      </div>
+      <div class="navitem education-domain nav-right" data-static-menu>
+        <a class="navlabel" href="{{ '/domains/professional.html' | relative_url }}"><span>Professional Practice and Development</span></a>
+        <button class="navtoggle" type="button" data-nav-toggle aria-expanded="false" aria-label="Open Professional Practice and Development menu">▾</button>
+        <div class="dropmenu">
+          <a href="{{ '/domains/professional.html' | relative_url }}#themes">Themes</a>
+          <a href="{{ '/domains/professional.html' | relative_url }}#knowledge">Professional knowledge</a>
+          <a href="{{ '/domains/professional.html' | relative_url }}#examples">Practical examples</a>
+          <a href="{{ '/domains/professional.html' | relative_url }}#questions">Interview questions</a>
         </div>
       </div>
     </nav>
@@ -119,15 +126,12 @@
   <main class="page-stage{% if interview_section or subject_section %} section-with-sidebar{% endif %}">
     {% if interview_section %}
     <aside class="section-sidebar" aria-label="Interview domains">
-      <strong>Interview domains</strong>
-      <a href="{{ '/teaching-pedagogy.html' | relative_url }}">Teaching &amp; Learning</a>
-      <a href="{{ '/classroom-relationships.html' | relative_url }}">Classroom Management</a>
-      <a href="{{ '/inclusion-support.html' | relative_url }}">Inclusion &amp; SEN/AEN</a>
-      <a href="{{ '/differentiation-accessibility.html' | relative_url }}">Differentiation</a>
-      <a href="{{ '/assessment-curriculum.html' | relative_url }}">Assessment &amp; Feedback</a>
-      <a href="{{ '/planning-curriculum.html' | relative_url }}">Planning &amp; Curriculum</a>
-      <a href="{{ '/collaboration-leadership.html' | relative_url }}">Relationships &amp; Collaboration</a>
-      <a href="{{ '/ethos-professionalism.html' | relative_url }}">Professionalism &amp; Ethos</a>
+      <strong>Domains</strong>
+      <a href="{{ '/domains/teaching.html' | relative_url }}">Teaching, Learning and Assessment</a>
+      <a href="{{ '/domains/relationships.html' | relative_url }}">Relationships and Communication</a>
+      <a href="{{ '/domains/inclusion.html' | relative_url }}">Inclusion and Differentiation</a>
+      <a href="{{ '/domains/school.html' | relative_url }}">Whole-School Contribution</a>
+      <a href="{{ '/domains/professional.html' | relative_url }}">Professional Practice and Development</a>
     </aside>
     {% elsif subject_section %}
     <aside class="section-sidebar" aria-label="Teaching subjects">
@@ -303,7 +307,7 @@
       };
 
       document.querySelectorAll('.topnav .navitem').forEach(item => {
-        if (item.querySelector(':scope > a.navlabel[href]') && item.querySelector(':scope > .dropmenu')) syncItem(item);
+        if (!item.hasAttribute('data-static-menu') && item.querySelector(':scope > a.navlabel[href]') && item.querySelector(':scope > .dropmenu')) syncItem(item);
       });
     })();
   </script>
