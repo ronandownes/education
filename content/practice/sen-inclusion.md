@@ -187,6 +187,8 @@ I approach this through **Start, Structure and Release**. I reduce unnecessary e
 
 ## Literacy and dyslexia | How do you support dyslexia or significant literacy difficulty?
 
+[Open the dedicated Dyslexia learning page — spoken answer, recall modes, read aloud and mathematics examples]({{ '/sen/dyslexia.html' | relative_url }}).
+
 
 | Access text | Build language | Show learning |
 | ---------------- | ----------------------- | ------------------------ |
