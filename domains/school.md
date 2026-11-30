@@ -5,11 +5,25 @@ permalink: /domains/school.html
 eyebrow: EDUCATION · PROFESSIONAL LEARNING
 intro: "Contribute to school ethos, collaboration, community and improvement."
 ---
-<div class="domain-jumps" aria-label="On this page"><a href="#themes">Themes</a> <a href="#knowledge">Professional knowledge</a> <a href="#examples">Practical examples</a> <a href="#questions">Interview questions</a></div>
+<div class="domain-jumps" aria-label="On this page"><a href="#competencies">Competency questions</a> <a href="#themes">Themes</a> <a href="#knowledge">Professional knowledge</a> <a href="#examples">Practical examples</a> <a href="#questions">Interview questions</a></div>
 
 <style>
 .domain-jumps{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 2rem}.domain-jumps a{border:1px solid #c5d1dc;padding:.45rem .8rem;border-radius:6px;text-decoration:none;font-weight:650}.doc-body h2[id]{scroll-margin-top:95px}.domain-question-bank details{margin:.5rem 0;border:1px solid #dbe2e9;border-radius:6px;padding:.65rem .9rem}.domain-question-bank summary{cursor:pointer;font-weight:600;line-height:1.5}.domain-question-bank p{margin:.7rem 0 .2rem}.domain-question-bank .q-id{font-size:.8em;color:#536879;margin-right:.5rem}.domain-question-bank input{font:inherit;width:100%;box-sizing:border-box;padding:.6rem;border:1px solid #aebdc9;border-radius:5px;margin:.5rem 0}.domain-question-bank [hidden]{display:none!important}@media print{.domain-jumps,.domain-question-bank input{display:none}}
 </style>
+
+<h2 id="competencies">Competency questions</h2>
+
+<ol class="competency-list">
+<li>Describe a contribution beyond your normal teaching duties.</li>
+<li>Give an example of taking on additional responsibility.</li>
+<li>Describe how you supported a colleague.</li>
+<li>How has collaborative planning improved your teaching?</li>
+<li>How would you contribute to a school open night?</li>
+<li>How do you develop relationships beyond the classroom?</li>
+<li>How would you contribute to the school's ethos and community?</li>
+</ol>
+
+[Choose an answer structure]({{ '/interview-approach.html' | relative_url }}) · [Further practice](#questions)
 
 <h2 id="themes">Themes</h2>
 
@@ -45,7 +59,7 @@ Existing evidence notes and suggested examples are linked below. Verify personal
 - [Supporting transition and belonging]({{ '/relationships-wellbeing.html' | relative_url }}) — Consider a practical bridge from primary mathematics and classroom routines.
 - [School-specific ethos]({{ '/ethos-professionalism.html' | relative_url }}) — Study the existing school-ethos rehearsal and adapt to the actual school.
 
-<h2 id="questions">Interview questions</h2>
+<h2 id="questions">Further practice</h2>
 
 **Rehearse existing answers and use the recording tools:**
 

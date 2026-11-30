@@ -5,11 +5,27 @@ permalink: /domains/professional.html
 eyebrow: EDUCATION · PROFESSIONAL LEARNING
 intro: "Demonstrate professional judgement, evidence, reflection and continuous improvement."
 ---
-<div class="domain-jumps" aria-label="On this page"><a href="#themes">Themes</a> <a href="#knowledge">Professional knowledge</a> <a href="#examples">Practical examples</a> <a href="#questions">Interview questions</a></div>
+<div class="domain-jumps" aria-label="On this page"><a href="#competencies">Competency questions</a> <a href="#themes">Themes</a> <a href="#knowledge">Professional knowledge</a> <a href="#examples">Practical examples</a> <a href="#questions">Interview questions</a></div>
 
 <style>
 .domain-jumps{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 2rem}.domain-jumps a{border:1px solid #c5d1dc;padding:.45rem .8rem;border-radius:6px;text-decoration:none;font-weight:650}.doc-body h2[id]{scroll-margin-top:95px}.domain-question-bank details{margin:.5rem 0;border:1px solid #dbe2e9;border-radius:6px;padding:.65rem .9rem}.domain-question-bank summary{cursor:pointer;font-weight:600;line-height:1.5}.domain-question-bank p{margin:.7rem 0 .2rem}.domain-question-bank .q-id{font-size:.8em;color:#536879;margin-right:.5rem}.domain-question-bank input{font:inherit;width:100%;box-sizing:border-box;padding:.6rem;border:1px solid #aebdc9;border-radius:5px;margin:.5rem 0}.domain-question-bank [hidden]{display:none!important}@media print{.domain-jumps,.domain-question-bank input{display:none}}
 </style>
+
+<h2 id="competencies">Competency questions</h2>
+
+<ol class="competency-list">
+<li>What would you do if a student made a disclosure?</li>
+<li>How does data protection affect professional practice?</li>
+<li>Give an example of self-motivation.</li>
+<li>Describe a challenging goal and how you achieved it.</li>
+<li>How do you maintain health and safety?</li>
+<li>Describe how you persisted through an obstacle.</li>
+<li>How do you maintain and develop your professional competence?</li>
+<li>How does your experience and educational philosophy align with the school?</li>
+<li>How do you reflect on and improve your individual and collaborative practice?</li>
+</ol>
+
+[Choose an answer structure]({{ '/interview-approach.html' | relative_url }}) · [Further practice](#questions)
 
 <h2 id="themes">Themes</h2>
 
@@ -43,7 +59,7 @@ Existing evidence notes and suggested examples are linked below. Verify personal
 - [Adapting to a new school]({{ '/professional-practice.html' | relative_url }}) — Review the existing professional responsibility evidence bank.
 - [Responding to feedback]({{ '/professional-practice.html' | relative_url }}) — Identify an authentic example and the change in practice it produced.
 
-<h2 id="questions">Interview questions</h2>
+<h2 id="questions">Further practice</h2>
 
 **Rehearse existing answers and use the recording tools:**
 

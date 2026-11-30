@@ -5,11 +5,28 @@ permalink: /domains/teaching.html
 eyebrow: EDUCATION · PROFESSIONAL LEARNING
 intro: "Plan for understanding, teach explicitly, check learning and adapt."
 ---
-<div class="domain-jumps" aria-label="On this page"><a href="#themes">Themes</a> <a href="#knowledge">Professional knowledge</a> <a href="#examples">Practical examples</a> <a href="#questions">Interview questions</a></div>
+<div class="domain-jumps" aria-label="On this page"><a href="#competencies">Competency questions</a> <a href="#themes">Themes</a> <a href="#knowledge">Professional knowledge</a> <a href="#examples">Practical examples</a> <a href="#questions">Interview questions</a></div>
 
 <style>
 .domain-jumps{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 2rem}.domain-jumps a{border:1px solid #c5d1dc;padding:.45rem .8rem;border-radius:6px;text-decoration:none;font-weight:650}.doc-body h2[id]{scroll-margin-top:95px}.domain-question-bank details{margin:.5rem 0;border:1px solid #dbe2e9;border-radius:6px;padding:.65rem .9rem}.domain-question-bank summary{cursor:pointer;font-weight:600;line-height:1.5}.domain-question-bank p{margin:.7rem 0 .2rem}.domain-question-bank .q-id{font-size:.8em;color:#536879;margin-right:.5rem}.domain-question-bank input{font:inherit;width:100%;box-sizing:border-box;padding:.6rem;border:1px solid #aebdc9;border-radius:5px;margin:.5rem 0}.domain-question-bank [hidden]{display:none!important}@media print{.domain-jumps,.domain-question-bank input{display:none}}
 </style>
+
+<h2 id="competencies">Competency questions</h2>
+
+<ol class="competency-list">
+<li>How do you plan a lesson and select materials?</li>
+<li>How do you teach a difficult or abstract concept?</li>
+<li>How do your methods differ between practical and theoretical lessons?</li>
+<li>How do you develop students’ ability to judge information critically?</li>
+<li>How do you evaluate your teaching as distinct from student learning?</li>
+<li>How do you use technology to improve learning?</li>
+<li>How do you manage classwork, homework, assessment and feedback?</li>
+<li>Describe a particularly successful learning activity.</li>
+<li>How do you ensure all students can see and engage with a demonstration?</li>
+<li>How do you develop a subject department plan?</li>
+</ol>
+
+[Choose an answer structure]({{ '/interview-approach.html' | relative_url }}) · [Further practice](#questions)
 
 <h2 id="themes">Themes</h2>
 
@@ -49,7 +66,7 @@ Existing evidence notes and suggested examples are linked below. Verify personal
 - [Assessment changes instruction]({{ '/assessment-reporting.html' | relative_url }}) — Use the existing formative assessment example; verify its evidence before interview.
 - [Transition Year mathematics]({{ '/planning-curriculum.html' | relative_url }}) — Investigations, practical applications and purposeful assessment.
 
-<h2 id="questions">Interview questions</h2>
+<h2 id="questions">Further practice</h2>
 
 **Rehearse existing answers and use the recording tools:**
 
