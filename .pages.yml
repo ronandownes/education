@@ -32,6 +32,16 @@ components:
 # The shared field definitions above do not need to move.
 # ==============================================================
 content:
+  - name: domains
+    label: "Five learning domains"
+    type: group
+    items:
+      - { name: domain_teaching, label: "Teaching, Learning and Assessment", type: file, path: domains/teaching.md, format: yaml-frontmatter, fields: *docfields }
+      - { name: domain_relationships, label: "Relationships and Communication", type: file, path: domains/relationships.md, format: yaml-frontmatter, fields: *docfields }
+      - { name: domain_inclusion, label: "Inclusion and Differentiation", type: file, path: domains/inclusion.md, format: yaml-frontmatter, fields: *docfields }
+      - { name: domain_school, label: "Whole-School Contribution", type: file, path: domains/school.md, format: yaml-frontmatter, fields: *docfields }
+      - { name: domain_professional, label: "Professional Practice and Development", type: file, path: domains/professional.md, format: yaml-frontmatter, fields: *docfields }
+      - { name: dyslexia, label: "SEN — Dyslexia", type: file, path: content/sen/dyslexia.md, format: yaml-frontmatter, fields: *docfields }
   - { name: home, label: "Home", type: file, path: index.md, format: yaml-frontmatter, fields: *homefields }
   - { name: stmarysnewport, label: "St Mary's Secondary School, Newport — Interview", type: file, path: content/schools/st-marys-newport.md, format: yaml-frontmatter, fields: *docfields }
   - { name: planning, label: "Planning & Curriculum", type: file, path: content/practice/planning-curriculum.md, format: yaml-frontmatter, fields: *docfields }
