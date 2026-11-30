@@ -4,7 +4,7 @@
   if (!topbar || !mobileNavToggle) return;
 
   const brand = document.querySelector('.brand');
-  const siteRoot = brand?.href || `${location.origin}/`;
+  const siteRoot = new URL(brand?.dataset.siteRoot || brand?.href || '/', location.href).href;
   const siteHref = path => new URL(path.replace(/^\/+/, ''), siteRoot).href;
 
   // Keep the current interview domain visibly anchored while the user moves
@@ -495,7 +495,7 @@
   });
 
   document.addEventListener('keydown', event => {
-    if (event.key === 'Escape') closeMobileNav();
+    if (event.key === 'Escape') { const activeToggle = document.querySelector('.navitem.is-open > [data-nav-toggle]'); closeMobileNav(); activeToggle?.focus(); }
   });
 
   window.addEventListener('resize', () => {
