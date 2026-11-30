@@ -431,6 +431,7 @@
   // Before that async rebuild finishes, make every old hard-coded hash a safe page
   // fallback rather than leaving a stale/dead anchor clickable.
   document.querySelectorAll('.topnav .dropmenu a[href*="#"]').forEach(link => {
+    if (link.closest('[data-static-menu]')) return;
     const url = new URL(link.href, location.href);
     link.href = `${url.pathname}${url.search}`;
   });
@@ -475,6 +476,20 @@
     });
   });
 
+  document.querySelectorAll('[data-static-menu] > [data-nav-toggle]').forEach(button => {
+    button.addEventListener('click', event => {
+      event.preventDefault();
+      event.stopPropagation();
+      const item = button.closest('.navitem');
+      const open = !item.classList.contains('is-open');
+      closeSubmenus(item);
+      item.classList.toggle('is-open', open);
+      button.setAttribute('aria-expanded', String(open));
+    });
+  });
+  document.querySelectorAll('[data-static-menu] .dropmenu a').forEach(link => {
+    link.addEventListener('click', () => { closeSubmenus(); closeMobileNav(); });
+  });
   document.addEventListener('click', event => {
     if (!event.target.closest('.topbar')) closeMobileNav();
   });
