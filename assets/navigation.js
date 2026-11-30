@@ -465,7 +465,7 @@
 
   document.querySelectorAll('.navitem > .navlabel').forEach(label => {
     label.addEventListener('click', event => {
-      if (window.innerWidth > 1400) return;
+      if (label.closest('[data-static-menu]') || window.innerWidth > 1400) return;
       const item = label.closest('.navitem');
       const menu = item?.querySelector(':scope > .dropmenu');
       if (!item || !menu || item.classList.contains('is-open')) return;
