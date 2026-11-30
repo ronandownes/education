@@ -6,43 +6,28 @@ This repository is Ronan Downes's working education and interview-preparation si
 
 ## Information Architecture
 
-The main navigation is built around **eight interview areas**, followed by **Up Next**, **Resources**, and dedicated **Profiles** and **Plans** shelves:
+The five permanent learning domains are the only main navigation items:
 
-1. Teaching & Learning
-2. Classroom Management
-3. SEN / AEN & Inclusion
-4. Differentiation & Accessibility
-5. Assessment, Feedback & Reporting
-6. Planning & Curriculum
-7. Relationships & Wellbeing
-8. Professional Responsibility & School Community
-9. Up Next
-10. Resources
-11. Profiles
-12. Plans
+1. Teaching, Learning and Assessment — `domains/teaching.md`
+2. Relationships and Communication — `domains/relationships.md`
+3. Inclusion and Differentiation — `domains/inclusion.md`
+4. Whole-School Contribution — `domains/school.md`
+5. Professional Practice and Development — `domains/professional.md`
 
-Do not restore **Subjects** as permanent top-level navigation unless Ronan explicitly asks for it. Subject pages can remain in the repository and may be reached from homepage launchpads or contextual links.
+Each domain has four stable sections in this order: Themes, Professional knowledge, Practical examples, Interview questions. The dropdown links to these sections directly; do not replace it with a generated list of question headings.
 
-Do not add separate top-level **Home**, **Practice**, **Schools**, **Timeline**, **Glossary** or **Interview** tabs unless Ronan explicitly asks for them. The Ronan Downes Education logo is the Home link.
+The five learning domains are organisational categories, not an official interview board marking scheme. Keep any ETB competency framework separately labelled. Preserve original workbook question IDs Q01–Q100; distinguish practice questions from verified interview wording. Where a question spans domains, give it a primary home and cross-link rather than duplicate it.
 
 ## Navigation Rules
 
-- Each of the eight interview-area titles is a direct link to the full notes page for that area.
-- **Up Next** is the short working queue for the next things to build, read or prepare. Keep it brief.
-- **Resources** is the document library for primary documents that Ronan wants close at hand. Prefer an in-page viewer and concise working summaries over sending the reader away from the site.
-- Where a resource benefits from variable depth, use a fast pre-built summary scale rather than requiring live processing on each change.
-- **Profiles** is a top-level shelf containing both **Class Profiles** and **School Profiles**.
-- **Plans** is a top-level shelf containing actual plans, schemes of work and curriculum specifications—not Planning & Curriculum interview questions.
-- Keep **Profiles** and then **Plans** as the final two top-level shelves.
-- Keep class pages and school profiles out of the **Teaching & Learning** dropdown.
-- Keep scheme-of-work pages out of the **Planning & Curriculum** dropdown.
-- The small dropdown control beside each interview-area title opens the current interview questions or subtopics.
-- Do not rely on stale hard-coded question anchors: navigation must be generated from or checked against the current rendered headings.
-- Keep the desktop headings compact and deliberately wrapped where appropriate rather than stretching them across the full width.
-- Policies is reached from the homepage reference shelf rather than occupying permanent top-level navigation.
-- Teaching experience is retained as an evidence bank under **Professional Responsibility**, not as a permanent Timeline tab.
-- Recurring professional language should live primarily in the relevant domain Word Walls. A legacy glossary file may remain in the repository but is not a permanent top-level navigation item.
-- On smaller screens, collapse the full navigation behind a standard hamburger button.
+- The logo links to the Education homepage. Keep the main navigation to five domains only.
+- Themes are the primary study entry point. Each substantial theme can acquire its own page when needed, starting with Dyslexia under Inclusion and Differentiation.
+- Keep professional knowledge separate from authentic evidence and practice questions. Reuse explanations through links rather than creating competing copies.
+- Use stable explicit section IDs: themes, knowledge, examples, questions. Preserve existing page URLs and content.
+- Keep Stories, recording tools, Word Wall, Profiles, Plans, Subjects, Resources and Policies available through the homepage or contextual links, not as additional top-level tabs.
+- The original eight domain notes are retained as linked detail pages; they are not the top-level architecture.
+- Use a compact mobile-friendly menu and keep keyboard navigation accessible.
+- Do not publish private interview recordings, identifiable student information, or confidential school records.
 
 ## Profiles
 
@@ -54,7 +39,7 @@ A school profile is not merely a history of the school. Keep asking: **what does
 
 ## Where Content Belongs
 
-Use the eight areas as the default filing system.
+Use the five domains as the default filing system. The older pages below remain linked source material.
 
 **Professional Responsibility & School Community** is the home for:
 - collaboration with colleagues and management
@@ -89,7 +74,7 @@ Keep **school sector/governance** separate from **ethos/patronage**. Voluntary s
 
 ## Word Walls
 
-Each of the eight interview domains has a compact Word Wall near the top of its notes page. The wall should use the user's settled interview language and display useful occurrence counts where those counts are being maintained.
+The existing domain notes retain their Word Walls; the five hubs organise their use. The wall should use the user's settled interview language and display useful occurrence counts where those counts are being maintained.
 
 Word Wall terms should reinforce the answers below them. Where a wall term occurs naturally in an answer, bolding may be used to strengthen visual retrieval. Do not force vocabulary into answers merely to increase counts.
 
