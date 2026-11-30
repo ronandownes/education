@@ -1,0 +1,109 @@
+---
+layout: doc
+title: "Teaching, Learning and Assessment"
+permalink: /domains/teaching.html
+eyebrow: EDUCATION · PROFESSIONAL LEARNING
+intro: "Plan for understanding, teach explicitly, check learning and adapt."
+---
+<div class="domain-jumps" aria-label="On this page"><a href="#themes">Themes</a> <a href="#knowledge">Professional knowledge</a> <a href="#examples">Practical examples</a> <a href="#questions">Interview questions</a></div>
+
+<style>
+.domain-jumps{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0 2rem}.domain-jumps a{border:1px solid #c5d1dc;padding:.45rem .8rem;border-radius:6px;text-decoration:none;font-weight:650}.doc-body h2[id]{scroll-margin-top:95px}.domain-question-bank details{margin:.5rem 0;border:1px solid #dbe2e9;border-radius:6px;padding:.65rem .9rem}.domain-question-bank summary{cursor:pointer;font-weight:600;line-height:1.5}.domain-question-bank p{margin:.7rem 0 .2rem}.domain-question-bank .q-id{font-size:.8em;color:#536879;margin-right:.5rem}.domain-question-bank input{font:inherit;width:100%;box-sizing:border-box;padding:.6rem;border:1px solid #aebdc9;border-radius:5px;margin:.5rem 0}.domain-question-bank [hidden]{display:none!important}@media print{.domain-jumps,.domain-question-bank input{display:none}}
+</style>
+
+<h2 id="themes">Themes</h2>
+
+Learn the themes first. Select a theme to explore the existing detailed notes; new topics can grow into their own pages without duplicating explanations.
+
+| Theme | Retrieval cues |
+| --- | --- |
+| [Planning and curriculum]({{ '/planning-curriculum.html' | relative_url }}) | Prior knowledge · prerequisites · intentions · success criteria · progression |
+| [Conceptual understanding and fluency]({{ '/teaching-learning.html' | relative_url }}) | Modelling · representations · reasoning · misconceptions · deliberate practice |
+| [Working memory and independence]({{ '/differentiation-accessibility.html' | relative_url }}) | Cognitive load · chunking · scaffolding · retrieval · gradual release |
+| [Assessment and feedback]({{ '/assessment-reporting.html' | relative_url }}) | Diagnostic questions · formative assessment · feedback · adaptation · progress |
+| [Mathematical literacy and numeracy]({{ '/teaching-learning.html' | relative_url }}) | Vocabulary · notation · reasoning · word problems · numeracy |
+| [Digital learning and AI]({{ '/teaching-learning.html' | relative_url }}) | Purpose · access · independence · checking understanding |
+
+<h2 id="knowledge">Professional knowledge</h2>
+
+**Planning.** Start with the students in front of you. Identify the learning intention, prerequisites, likely misconceptions and evidence of success.
+
+**Teaching.** Explain clearly, model thinking and connect representations. Balance conceptual understanding and procedural fluency.
+
+**Assessment.** Elicit evidence during learning, interpret it and respond. Feedback should lead to a next action.
+
+**Independence.** Fade scaffolds when evidence shows learners are ready; consolidate and revisit learning.
+
+- [Planning and curriculum — detailed notes]({{ '/planning-curriculum.html' | relative_url }})
+- [Conceptual understanding and fluency — detailed notes]({{ '/teaching-learning.html' | relative_url }})
+- [Working memory and independence — detailed notes]({{ '/differentiation-accessibility.html' | relative_url }})
+- [Assessment and feedback — detailed notes]({{ '/assessment-reporting.html' | relative_url }})
+
+<h2 id="examples">Practical examples</h2>
+
+Existing evidence notes and suggested examples are linked below. Verify personal experiences and observed results before using them in an interview; illustrative strategies are not claims of past achievement.
+
+- [Zero-product rule and graphs]({{ '/teaching-learning.html' | relative_url }}) — Connect factors, roots and x-intercepts; see existing evidence notes.
+- [Complex numbers and the Argand diagram]({{ '/teaching-learning.html' | relative_url }}) — Revisit number-system extensions and diagnose misconceptions.
+- [Trigonometry and gradual release]({{ '/teaching-learning.html' | relative_url }}) — Label, identify sides, choose the ratio and remove prompts when secure.
+- [Assessment changes instruction]({{ '/assessment-reporting.html' | relative_url }}) — Use the existing formative assessment example; verify its evidence before interview.
+- [Transition Year mathematics]({{ '/planning-curriculum.html' | relative_url }}) — Investigations, practical applications and purposeful assessment.
+
+<h2 id="questions">Interview questions</h2>
+
+**Rehearse existing answers and use the recording tools:**
+
+- [Teaching and pedagogy rehearsal]({{ '/teaching-pedagogy.html' | relative_url }})
+- [Assessment and curriculum rehearsal]({{ '/assessment-curriculum.html' | relative_url }})
+- [Stories — complete rehearsal bank]({{ '/stories.html' | relative_url }})
+
+**Practice questions from Competencies v5** (38). These retain the original question IDs and wording and are not verified interview transcripts. Use the themes and existing answers to build a response. For experience questions use authentic STAR/R evidence; direct knowledge questions need not be forced into STAR/R.
+
+<div class="domain-question-bank" id="domain-question-bank">
+<label for="domain-question-search">Find a question</label>
+<input id="domain-question-search" type="search" placeholder="Search question or Q-number">
+<p id="domain-question-count" aria-live="polite">38 questions</p>
+<details><summary><span class="q-id">Q02</span>What does an effective Mathematics lesson look like?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q03</span>Tell us about a particularly successful Mathematics lesson.</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q04</span>How do you develop conceptual understanding rather than procedural fluency alone?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q10</span>How do you assess students’ progress in Mathematics?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q11</span>Tell us about a time assessment evidence changed your teaching.</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q12</span>How do you plan a unit of learning?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q13</span>How do you use digital technology to improve Mathematics learning?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q30</span>How do you introduce a new mathematical concept?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q31</span>How do you use problem-solving to develop mathematical understanding?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q32</span>How do you move students from guided practice to independence?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q33</span>Describe a time you addressed a persistent mathematical misconception.</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q34</span>How do you develop mathematical reasoning and communication?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q35</span>How do you maintain engagement when teaching a challenging topic?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q36</span>How do you balance conceptual understanding and procedural fluency?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q37</span>How do you plan for Junior Cycle Mathematics?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q38</span>How do you prepare Leaving Certificate students for examinations without teaching solely to the test?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q40</span>How do you use learning intentions and success criteria?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q41</span>How do you sequence topics over a term or year?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q42</span>How do you plan for Transition Year Mathematics?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q43</span>How do you develop algebraic thinking from arithmetic?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q44</span>How do you respond to gaps in prerequisite mathematical knowledge?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q45</span>How do you decide whether to reteach a topic or progress to the next one?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q61</span>What is the difference between formative and summative assessment?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q62</span>How do you check understanding during a lesson?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q63</span>How do you give feedback that students actually use?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q64</span>How do you use homework to support and assess learning?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q65</span>How do you use standardised assessment information alongside classroom evidence?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q66</span>How do you prepare students to evaluate their own mathematical work?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q67</span>How do you design a fair Mathematics assessment?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q68</span>What has your experience with examination marking taught you about assessment?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q69</span>How do you support literacy in the Mathematics classroom?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q70</span>How do you develop numeracy beyond routine calculation?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q71</span>How do you develop digital literacy through Mathematics?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q72</span>Give an example of using technology to make a difficult concept accessible.</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q73</span>How do you teach students to interpret statistical information critically?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q74</span>How do you help students make sense of mathematical word problems?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q75</span>How do you use digital resources while maintaining student independence?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+<details><summary><span class="q-id">Q76</span>What is your approach to AI in education?</summary><p>Identify the theme; speak for 60–120 seconds before consulting the notes. For a specific experience, retrieve Situation, Task, Action, Result and Reflection.</p><p><a href="#themes">Themes</a> · <a href="#knowledge">Knowledge</a> · <a href="#examples">Examples</a></p></details>
+</div>
+<script>
+(()=>{const root=document.getElementById('domain-question-bank');if(!root)return;const input=root.querySelector('input'),items=[...root.querySelectorAll('details')],count=root.querySelector('#domain-question-count');input.addEventListener('input',()=>{const term=input.value.trim().toLowerCase();let n=0;items.forEach(el=>{el.hidden=!el.querySelector('summary').textContent.toLowerCase().includes(term);if(!el.hidden)n++;});count.textContent=n+' questions';});})();
+</script>
+
+[Education home]({{ '/' | relative_url }})
