@@ -1,10 +1,18 @@
 ---
 layout: doc
-title: Education
-eyebrow: PROFESSIONAL LEARNING · INTERVIEW PRACTICE
-intro: Learn the themes, develop professional knowledge, retrieve practical examples and practise interview questions.
+title: Well Connected Education Manifesto
+eyebrow: RONAN DOWNES
+intro: Professional competencies and educational perspectives for the AI era.
 ---
-## Five domains
+## Philosophy and outlook
+
+Education should develop deep understanding, intellectual independence and the confidence to learn throughout life. AI changes how we access information and practise skills; it makes sound judgement, foundational knowledge, critical thinking and human relationships more important, not less.
+
+This working manifesto connects educational principles, classroom practice and evidence with the future of education.
+
+[Interview approach — question types, answer structures and limitations]({{ '/interview-approach.html' | relative_url }})
+
+## Five professional domains
 
 | Domain | Start here |
 | --- | --- |
@@ -20,9 +28,9 @@ intro: Learn the themes, develop professional knowledge, retrieve practical exam
 
 [Stories and recording]({{ '/stories.html' | relative_url }}) · [Resources]({{ '/resources.html' | relative_url }}) · [Policies]({{ '/policies.html' | relative_url }}) · [Subjects]({{ '/subjects.html' | relative_url }}) · [Profiles]({{ '/content/profiles.html' | relative_url }}) · [Class profiles]({{ '/teaching/class-profiles.html' | relative_url }}) · [Plans]({{ '/planning/schemes-of-work.html' | relative_url }})
 
-## Five ETB teacher competencies
+## Five teacher competencies
 
-The five competencies below are drawn from the Tipperary ETB teacher application. They are an interview assessment framework, rather than eight separate topics to memorise.
+The following competencies provide one interview assessment framework, distinct from the five study domains.
 
 | Competency | What to demonstrate |
 | --- | --- |
@@ -61,4 +69,4 @@ The five competencies below are drawn from the Tipperary ETB teacher application
 
 Do not try to memorise a script. Use a term as a retrieval cue: what do I do, why do I do it, who does it help, what evidence do I look for, and what do I change next?
 
-The existing Word Wall retains its original categories as retrieval filters. The five domain hubs above are the primary navigation. The ETB competencies are an assessment framework, distinct from these learning domains.
+The existing Word Wall retains its original categories as retrieval filters. The five domain hubs above are the primary navigation. The teacher competencies are an assessment framework, distinct from these learning domains.
