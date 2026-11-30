@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex,nofollow">
   <meta name="description" content="{{ page.intro | escape }}">
-  <title>{{ page.title }} | Ronan Downes Education</title>
+  <title>{{ page.title }} | Well Connected Education Manifesto</title>
   <link rel="icon" href="{{ '/assets/favicon.svg' | relative_url }}" type="image/svg+xml">
   <link rel="stylesheet" href="{{ '/assets/styles.css' | relative_url }}?v={{ site.github.build_revision }}">
   <link rel="stylesheet" href="{{ '/assets/cm-audio.css' | relative_url }}?v={{ site.github.build_revision }}">
@@ -17,11 +17,11 @@
     .topnav>.education-domain.is-open>.dropmenu{display:block}
     .topnav>.education-domain>.navlabel:focus-visible{outline:2px solid #185abc;outline-offset:-3px}
     @media(max-width:1400px){.topnav>.education-domain{flex:0 0 auto;width:100%;grid-template-columns:minmax(0,1fr)}.topnav>.education-domain>.navlabel{padding:8px 12px;font-size:.95rem}.topnav>.education-domain>.dropmenu{width:100%}}
-  </style>
+  .ecosystem-brand.navitem{display:flex;align-items:center;flex:0 0 auto;width:auto;min-height:0;border:0;position:relative}.ecosystem-brand .brand{border:0;background:none;padding:4px 2px;cursor:pointer}.ecosystem-brand .brand img{width:190px;height:auto}.ecosystem-brand>.dropmenu{display:none;position:absolute;top:100%;left:0;width:215px;max-height:80vh;overflow:auto;z-index:1001}.ecosystem-brand.is-open>.dropmenu{display:block}.ecosystem-brand:not(.is-open)>.dropmenu,.topnav>.education-domain:not(.is-open)>.dropmenu{display:none!important}.ecosystem-brand .brand:focus-visible{outline:2px solid #185abc}.doc-paper h1{font-size:1.55rem;font-weight:650;letter-spacing:0}.doc-body h2{font-size:1.13rem}.doc-body h3{font-size:1rem}.doc-body p,.doc-body li{font-size:.94rem;line-height:1.55}.doc-intro{font-size:.94rem;margin-bottom:18px}.competency-list li{padding:.24rem 0} @media(max-width:600px){.ecosystem-brand .brand img{width:164px}.doc-paper h1{font-size:1.4rem}}</style>
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="{{ '/' | relative_url }}" aria-label="Ronan Downes Education — Home"><img src="{{ '/assets/education-logo.svg' | relative_url }}" alt="Ronan Downes Education"></a>
+    <div class="navitem ecosystem-brand" data-static-menu><button class="brand" type="button" data-nav-toggle data-site-root="{{ '/' | relative_url }}" aria-label="Open Well Connected Education navigation" aria-expanded="false" aria-controls="ecosystem-menu"><img src="{{ '/assets/education-logo.svg' | relative_url }}" alt="Well Connected Education Manifesto"></button><div class="dropmenu" id="ecosystem-menu"><a href="{{ '/' | relative_url }}">Education Manifesto</a><a href="{{ '/interview-approach.html' | relative_url }}">Interview approach</a><a href="https://ronandownes.github.io/book/">Maths Book</a><a href="https://ronandownes.github.io/apps/">Maths Apps</a><a href="https://ronandownes.github.io/calculator/">Calculator</a><a href="https://ronandownes.github.io/pastpapers/">Past Papers</a><a href="https://ronandownes.github.io/apps/apps/expansion-worksheets/">Worksheets</a><a href="https://ronandownes.github.io/ft/">Formulae and Tables</a><a href="https://ronandownes.github.io/formulas/">Formulas</a><a href="https://www.desmos.com/calculator">Desmos</a></div></div>
     <button class="mobile-nav-toggle" type="button" aria-controls="mainNav" aria-expanded="false" aria-label="Open main navigation">
       <span class="mobile-nav-icon" aria-hidden="true"></span>
     </button>
@@ -29,28 +29,31 @@
       <div class="navitem education-domain" data-static-menu>
         <button class="navlabel" type="button" data-nav-toggle aria-expanded="false" aria-controls="domain-menu-teaching"><span>Teaching, Learning and Assessment</span></button>
         <div class="dropmenu" id="domain-menu-teaching">
+          <a href="{{ '/domains/teaching.html' | relative_url }}#competencies">Competency questions</a>
           <a href="{{ '/domains/teaching.html' | relative_url }}#themes">Themes</a>
           <a href="{{ '/domains/teaching.html' | relative_url }}#knowledge">Professional knowledge</a>
           <a href="{{ '/domains/teaching.html' | relative_url }}#examples">Practical examples</a>
-          <a href="{{ '/domains/teaching.html' | relative_url }}#questions">Interview questions</a>
+          <a href="{{ '/domains/teaching.html' | relative_url }}#questions">Further practice</a>
         </div>
       </div>
       <div class="navitem education-domain" data-static-menu>
         <button class="navlabel" type="button" data-nav-toggle aria-expanded="false" aria-controls="domain-menu-relationships"><span>Relationships and Communication</span></button>
         <div class="dropmenu" id="domain-menu-relationships">
+          <a href="{{ '/domains/relationships.html' | relative_url }}#competencies">Competency questions</a>
           <a href="{{ '/domains/relationships.html' | relative_url }}#themes">Themes</a>
           <a href="{{ '/domains/relationships.html' | relative_url }}#knowledge">Professional knowledge</a>
           <a href="{{ '/domains/relationships.html' | relative_url }}#examples">Practical examples</a>
-          <a href="{{ '/domains/relationships.html' | relative_url }}#questions">Interview questions</a>
+          <a href="{{ '/domains/relationships.html' | relative_url }}#questions">Further practice</a>
         </div>
       </div>
       <div class="navitem education-domain" data-static-menu>
         <button class="navlabel" type="button" data-nav-toggle aria-expanded="false" aria-controls="domain-menu-inclusion"><span>Inclusion and Differentiation</span></button>
         <div class="dropmenu" id="domain-menu-inclusion">
+          <a href="{{ '/domains/inclusion.html' | relative_url }}#competencies">Competency questions</a>
           <a href="{{ '/domains/inclusion.html' | relative_url }}#themes">Themes</a>
           <a href="{{ '/domains/inclusion.html' | relative_url }}#knowledge">Professional knowledge</a>
           <a href="{{ '/domains/inclusion.html' | relative_url }}#examples">Practical examples</a>
-          <a href="{{ '/domains/inclusion.html' | relative_url }}#questions">Interview questions</a>
+          <a href="{{ '/domains/inclusion.html' | relative_url }}#questions">Further practice</a>
           <span class="dropmenu-heading">Featured theme</span>
           <a href="{{ '/sen/dyslexia.html' | relative_url }}">Dyslexia</a>
         </div>
@@ -58,19 +61,21 @@
       <div class="navitem education-domain nav-right" data-static-menu>
         <button class="navlabel" type="button" data-nav-toggle aria-expanded="false" aria-controls="domain-menu-school"><span>Whole-School Contribution</span></button>
         <div class="dropmenu" id="domain-menu-school">
+          <a href="{{ '/domains/school.html' | relative_url }}#competencies">Competency questions</a>
           <a href="{{ '/domains/school.html' | relative_url }}#themes">Themes</a>
           <a href="{{ '/domains/school.html' | relative_url }}#knowledge">Professional knowledge</a>
           <a href="{{ '/domains/school.html' | relative_url }}#examples">Practical examples</a>
-          <a href="{{ '/domains/school.html' | relative_url }}#questions">Interview questions</a>
+          <a href="{{ '/domains/school.html' | relative_url }}#questions">Further practice</a>
         </div>
       </div>
       <div class="navitem education-domain nav-right" data-static-menu>
         <button class="navlabel" type="button" data-nav-toggle aria-expanded="false" aria-controls="domain-menu-professional"><span>Professional Practice and Development</span></button>
         <div class="dropmenu" id="domain-menu-professional">
+          <a href="{{ '/domains/professional.html' | relative_url }}#competencies">Competency questions</a>
           <a href="{{ '/domains/professional.html' | relative_url }}#themes">Themes</a>
           <a href="{{ '/domains/professional.html' | relative_url }}#knowledge">Professional knowledge</a>
           <a href="{{ '/domains/professional.html' | relative_url }}#examples">Practical examples</a>
-          <a href="{{ '/domains/professional.html' | relative_url }}#questions">Interview questions</a>
+          <a href="{{ '/domains/professional.html' | relative_url }}#questions">Further practice</a>
         </div>
       </div>
     </nav>
@@ -142,11 +147,6 @@
       <p class="doc-kicker">{{ page.eyebrow }}</p>
       <h1>{{ page.title }}</h1>
       {% if page.intro %}<p class="doc-intro">{{ page.intro }}</p>{% endif %}
-      <div class="doc-toolbar" aria-label="Document controls">
-        <a class="edit-link cms-edit-link" href="https://github.com/ronandownes/education" target="_blank" rel="noopener">Repo</a>
-        <a class="edit-link github-edit-link" href="https://github.com/ronandownes/education/blob/main/{{ page.path }}" target="_blank" rel="noopener">Code</a>
-        <button type="button" data-action="print">Print</button>
-      </div>
       <div class="doc-body" id="docBody">{{ content }}</div>
       <script>
         (() => {
@@ -168,39 +168,9 @@
       </script>
     </article>
   </main>
-  <div id="floating-page-tools" aria-label="Page tools">
-    <button id="floating-page-tools-toggle" type="button" aria-expanded="false" aria-label="Show page tools" title="Show page tools">Tools</button>
-    <a id="floating-page-cms" href="https://github.dev/ronandownes/education/blob/main/{{ page.path }}" target="_blank" rel="noopener" title="Open in VS Code for the web">Code</a>
-    <a id="floating-page-github" href="https://github.com/ronandownes/education/edit/main/{{ page.path }}" target="_blank" rel="noopener">GitHub</a>
-    <button id="floating-page-print" type="button" onclick="window.print()">Print</button>
-  </div>
-  <script>
-    (() => {
-      const panel = document.getElementById('floating-page-tools');
-      const toggle = document.getElementById('floating-page-tools-toggle');
-      if (!panel || !toggle) return;
-      const setExpanded = expanded => {
-        panel.classList.toggle('is-expanded', expanded);
-        toggle.setAttribute('aria-expanded', String(expanded));
-        toggle.setAttribute('aria-label', expanded ? 'Hide page tools' : 'Show page tools');
-        toggle.title = expanded ? 'Hide page tools' : 'Show page tools';
-      };
-      toggle.addEventListener('click', () => setExpanded(!panel.classList.contains('is-expanded')));
-      document.addEventListener('pointerdown', event => {
-        if (!panel.contains(event.target)) setExpanded(false);
-      });
-      document.addEventListener('keydown', event => {
-        if (event.key === 'Escape' && panel.classList.contains('is-expanded')) {
-          setExpanded(false);
-          toggle.focus();
-        }
-      });
-    })();
-  </script>
   <script src="{{ '/assets/navigation.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
   <script src="{{ '/assets/cm-audio.js' | relative_url }}?v={{ site.github.build_revision }}"></script>
   <script>
-    document.querySelector('[data-action="print"]')?.addEventListener('click', () => window.print());
 
     (() => {
       const body = document.getElementById('docBody');
