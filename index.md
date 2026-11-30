@@ -1,9 +1,25 @@
 ---
 layout: doc
-title: Interview Master Resources
-eyebrow: RAPID INTERVIEW RECALL
-intro: Use the wall to retrieve the professional language, then open a term to go deeper into what it means, who it helps, how to use it and the interview line.
+title: Education
+eyebrow: PROFESSIONAL LEARNING · INTERVIEW PRACTICE
+intro: Learn the themes, develop professional knowledge, retrieve practical examples and practise interview questions.
 ---
+## Five domains
+
+| Domain | Start here |
+| --- | --- |
+| [Teaching, Learning and Assessment]({{ '/domains/teaching.html' | relative_url }}) | Planning, curriculum, mathematical pedagogy, working memory, literacy, assessment and digital learning |
+| [Relationships and Communication]({{ '/domains/relationships.html' | relative_url }}) | Classroom management, routines, motivation, relationships and communication |
+| [Inclusion and Differentiation]({{ '/domains/inclusion.html' | relative_url }}) | SEN/AEN, individual needs, accessible teaching and appropriate challenge |
+| [Whole-School Contribution]({{ '/domains/school.html' | relative_url }}) | Ethos, teamwork, leadership, wellbeing and school improvement |
+| [Professional Practice and Development]({{ '/domains/professional.html' | relative_url }}) | Professional judgement, reflection, CPD, safeguarding and interview suitability |
+
+**Featured theme:** [Dyslexia — mathematics teaching and retrieval practice]({{ '/sen/dyslexia.html' | relative_url }}).
+
+## Reference and practice
+
+[Stories and recording]({{ '/stories.html' | relative_url }}) · [Resources]({{ '/resources.html' | relative_url }}) · [Policies]({{ '/policies.html' | relative_url }}) · [Subjects]({{ '/subjects.html' | relative_url }}) · [Profiles]({{ '/content/profiles.html' | relative_url }}) · [Class profiles]({{ '/teaching/class-profiles.html' | relative_url }}) · [Plans]({{ '/planning/schemes-of-work.html' | relative_url }})
+
 ## Five ETB teacher competencies
 
 The five competencies below are drawn from the Tipperary ETB teacher application. They are an interview assessment framework, rather than eight separate topics to memorise.
@@ -45,4 +61,4 @@ The five competencies below are drawn from the Tipperary ETB teacher application
 
 Do not try to memorise a script. Use a term as a retrieval cue: what do I do, why do I do it, who does it help, what evidence do I look for, and what do I change next?
 
-The wall is mapped across Teaching & Learning, Classroom Management, AEN & Inclusion, Differentiation & Accessibility, Assessment / Feedback / Reporting, Planning & Curriculum, Relationships & Wellbeing, and Professional Responsibility.
+The existing Word Wall retains its original categories as retrieval filters. The five domain hubs above are the primary navigation. The ETB competencies are an assessment framework, distinct from these learning domains.
