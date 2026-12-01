@@ -20,6 +20,7 @@ intro: "Plan for understanding, teach explicitly, check learning and adapt."
 <li>How do you develop students’ ability to judge information critically?</li>
 <li>How do you evaluate your teaching as distinct from student learning?</li>
 <li>How do you use technology to improve learning?</li>
+<li><a href="#assessment-strategy">What is your assessment strategy?</a></li>
 <li>How do you manage classwork, homework, assessment and feedback?</li>
 <li>Describe a particularly successful learning activity.</li>
 <li>How do you ensure all students can see and engage with a demonstration?</li>
@@ -27,6 +28,19 @@ intro: "Plan for understanding, teach explicitly, check learning and adapt."
 </ol>
 
 [Choose an answer structure]({{ '/interview-approach.html' | relative_url }}) · [Further practice](#questions)
+
+<h3 id="assessment-strategy">What is your assessment strategy?</h3>
+
+**Recall cues:** Prior knowledge · Formative assessment · Feedback · Adaptation · Progress
+
+**Short answer.** I use diagnostic assessment to establish prior knowledge and formative assessment throughout lessons to identify understanding and misconceptions. I provide actionable feedback, adapt my teaching accordingly and use summative assessment to evaluate progress over time.
+
+<details><summary>Expanded answer</summary>
+<p>I start by establishing what students already know. During lessons, I use questioning, observation, short tasks and checks for understanding to identify misconceptions and decide whether to reteach, scaffold or move on. I give specific feedback that students can act on, allow them to improve their work and check whether that improvement has taken place. Summative assessment helps me evaluate progress and plan subsequent learning.</p>
+</details>
+
+[Assessment and feedback — detailed notes]({{ '/assessment-reporting.html' | relative_url }})
+
 
 <h2 id="themes">Themes</h2>
 
@@ -47,7 +61,9 @@ Learn the themes first. Select a theme to explore the existing detailed notes; n
 
 **Teaching.** Explain clearly, model thinking and connect representations. Balance conceptual understanding and procedural fluency.
 
-**Assessment.** Elicit evidence during learning, interpret it and respond. Feedback should lead to a next action.
+**Assessment.** Elicit and interpret evidence of learning: diagnostic assessment establishes starting points, formative assessment informs ongoing decisions, and summative assessment evaluates achievement at a given point.
+
+**Feedback.** Feedback is distinct from assessment, although closely connected. Assessment identifies where a learner is; feedback identifies a meaningful next step. Responsive teaching adapts instruction in light of that evidence. Give learners time to act on feedback and check the effect. Feedback belongs within Teaching, Learning and Assessment, not in a separate top-level domain.
 
 **Independence.** Fade scaffolds when evidence shows learners are ready; consolidate and revisit learning.
 
