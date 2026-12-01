@@ -202,15 +202,18 @@ I approach this through **Access text, Build language and Show learning**. I rem
 
 ## Numeracy difficulty | How do you support dyscalculia or significant numeracy difficulty?
 
+[Open the dedicated Dyscalculia practice page]({{ '/sen/dyscalculia.html' | relative_url }}) for the full spoken answer, classroom strategies and Mathematics example.
 
-| Diagnose | Represent | Secure |
-| -------------------- | ------------------ | ----------------------- |
-| **Prerequisite gap** | **Concrete model** | **Structured practice** |
-| **Misconception** | **Visual model** | **Check transfer** |
+| Identify the barrier | Make meaning visible | Build and review |
+| -------------------- | ------------------- | ---------------- |
+| **Number sense or prerequisite gap** | **Concrete and visual models** | **Structured, low-stakes practice** |
+| **Misconception or working-memory load** | **Worked and part-completed examples** | **Check transfer and independence** |
 
+I start with the learner's work and identify the particular barrier: for example, understanding quantity or place value, recalling facts, estimating, sequencing a method or keeping several steps in mind. Dyscalculia is not laziness or low intelligence, and a diagnosis alone does not tell me what this student needs.
 
-I approach this through **Diagnose, Represent and Secure**. I identify the specific mathematical barrier rather than assuming a general inability. I return to prerequisite concepts, use concrete or visual representations, reduce unnecessary cognitive load, provide structured practice and check whether understanding transfers beyond the scaffold.
+I teach the meaning before expecting fluent procedure. I might ask whether an answer should be larger or smaller, positive or negative, or roughly where it belongs on a number line. Before solving an equation, I can ask whether a suggested value makes the statement true. I use concrete materials and visual models—such as counters, number lines, place-value grids, fraction bars or algebra tiles—alongside clear modelling, worked examples and small steps.
 
+I reduce avoidable working-memory load with a checklist or part-completed example, and use short, varied practice with regular review rather than relying on speed. Whiteboards, visual prompts and quick checks can support the whole class without singling a student out. I may adjust the amount of repetition, provide more time or keep a scaffold available, while still expecting the learner to think, explain, attempt and improve. I check whether understanding transfers when the prompt is reduced, collaborate with the student and relevant support staff, and adapt the support so participation and independence grow.
 
 
 ## Communication and language | How do you support speech, language or communication needs?
