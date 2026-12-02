@@ -25,6 +25,7 @@ intro: "Plan for understanding, teach explicitly, check learning and adapt."
 <li>Describe a particularly successful learning activity.</li>
 <li>How do you ensure all students can see and engage with a demonstration?</li>
 <li>How do you develop a subject department plan?</li>
+<li><a href="#literacy-numeracy">How do you support literacy and numeracy?</a></li>
 </ol>
 
 [Choose an answer structure]({{ '/interview-approach.html' | relative_url }}) · [Further practice](#questions)
@@ -42,6 +43,24 @@ intro: "Plan for understanding, teach explicitly, check learning and adapt."
 [Assessment and feedback — detailed notes]({{ '/assessment-reporting.html' | relative_url }})
 
 
+<h3 id="literacy-numeracy">How do you support literacy and numeracy in the Mathematics classroom?</h3>
+<div id="literacy-recall" class="literacy-recall">
+<style>
+.literacy-recall .cue-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.5rem;margin:.75rem 0}.literacy-recall .cue{border:1px solid #94a3b8;border-radius:8px;padding:.65rem;text-align:center;line-height:1.35}.literacy-recall .cue-icon{font-size:1.8rem;display:block;margin-bottom:.3rem}.literacy-recall button{font:inherit;border:1px solid #94a3b8;background:transparent;color:inherit;padding:.45rem .7rem;border-radius:5px;cursor:pointer}.literacy-recall button[aria-pressed=true]{background:#e2e8f0;color:#172554}.literacy-recall .recall-controls{display:flex;flex-wrap:wrap;gap:.4rem}.literacy-recall [hidden]{display:none!important}@media print{.literacy-recall .recall-controls{display:none}.literacy-recall .cue-grid{break-inside:avoid}.literacy-recall #literacy-verbatim[hidden]{display:block!important}}
+</style>
+<div class="recall-controls" role="group" aria-label="Retrieval practice">
+<button type="button" aria-pressed="false" data-mode="icons">Pictures only</button><button type="button" aria-pressed="false" data-mode="cues">Touchstones</button><button type="button" aria-pressed="true" data-mode="full">Expanded answer</button>
+</div>
+<div class="cue-grid"><div class="cue"><span class="cue-icon" aria-hidden="true">👥</span><strong class="cue-label">Know your learners</strong></div><div class="cue"><span class="cue-icon" aria-hidden="true">💬</span><strong class="cue-label">Everyday language</strong></div><div class="cue"><span class="cue-icon" aria-hidden="true">📖</span><strong class="cue-label">Storytelling and familiar contexts</strong></div><div class="cue"><span class="cue-icon" aria-hidden="true">🗣️</span><strong class="cue-label">Clear exposition and questioning</strong></div><div class="cue"><span class="cue-icon" aria-hidden="true">✏️</span><strong class="cue-label">Formal language and notation</strong></div></div>
+<div id="literacy-verbatim"><p>I think supporting literacy begins with knowing your learners — knowing their interests, their experiences and the language they're comfortable with.</p>
+<p>I use storytelling, familiar contexts and clear exposition to build a bridge between everyday language and formal mathematical language and notation.</p>
+<p>For instance, when introducing simultaneous equations, I might use the context of ordering burgers and chips. If that doesn't resonate with the students, I have other examples available, such as school concert ticket sales or purchases in the school canteen.</p>
+<p>Through questioning and discussion, I develop the mathematical reasoning before attaching the formal terminology to it.</p></div>
+</div>
+<script>
+(function(){var root=document.getElementById('literacy-recall');if(!root)return;root.querySelectorAll('button[data-mode]').forEach(function(b){b.addEventListener('click',function(){var mode=b.dataset.mode;root.querySelectorAll('button[data-mode]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});root.querySelector('#literacy-verbatim').hidden=mode!=='full';root.querySelectorAll('.cue-label').forEach(function(x){x.hidden=mode==='icons';});});});})();
+</script>
+
 <h2 id="themes">Themes</h2>
 
 Learn the themes first. Select a theme to explore the existing detailed notes; new topics can grow into their own pages without duplicating explanations.
@@ -52,7 +71,7 @@ Learn the themes first. Select a theme to explore the existing detailed notes; n
 | [Conceptual understanding and fluency]({{ '/teaching-learning.html' | relative_url }}) | Modelling · representations · reasoning · misconceptions · deliberate practice |
 | [Working memory and independence]({{ '/differentiation-accessibility.html' | relative_url }}) | Cognitive load · chunking · scaffolding · retrieval · gradual release |
 | [Assessment and feedback]({{ '/assessment-reporting.html' | relative_url }}) | Diagnostic questions · formative assessment · feedback · adaptation · progress |
-| [Mathematical literacy and numeracy]({{ '/teaching-learning.html' | relative_url }}) | Vocabulary · notation · reasoning · word problems · numeracy |
+| [Mathematical literacy and numeracy](#literacy-numeracy) | Vocabulary · notation · reasoning · word problems · numeracy |
 | [Digital learning and AI]({{ '/teaching-learning.html' | relative_url }}) | Purpose · access · independence · checking understanding |
 
 <h2 id="knowledge">Professional knowledge</h2>
