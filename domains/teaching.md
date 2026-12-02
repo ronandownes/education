@@ -44,9 +44,10 @@ intro: "Plan for understanding, teach explicitly, check learning and adapt."
 
 
 <h3 id="literacy-numeracy">How do you support literacy and numeracy in the Mathematics classroom?</h3>
-<p><a href="https://ronandownes.github.io/apps/algebra/mathematical-literacy/index.html">Open the classroom Mathematical Literacy app</a></p>
+<p><strong>Interview answer</strong></p>
 <div id="literacy-recall" class="literacy-recall">
 <style>
+.doc-body #literacy-numeracy{scroll-margin-top:100px}
 .literacy-recall .cue-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:.5rem;margin:.75rem 0}.literacy-recall .cue{border:1px solid #94a3b8;border-radius:8px;padding:.65rem;text-align:center;line-height:1.35}.literacy-recall .cue-icon{font-size:1.8rem;display:block;margin-bottom:.3rem}.literacy-recall button{font:inherit;border:1px solid #94a3b8;background:transparent;color:inherit;padding:.45rem .7rem;border-radius:5px;cursor:pointer}.literacy-recall button[aria-pressed=true]{background:#e2e8f0;color:#172554}.literacy-recall .recall-controls{display:flex;flex-wrap:wrap;gap:.4rem}.literacy-recall [hidden]{display:none!important}@media print{.literacy-recall .recall-controls{display:none}.literacy-recall .cue-grid{break-inside:avoid}.literacy-recall #literacy-verbatim[hidden]{display:block!important}}
 </style>
 <div class="recall-controls" role="group" aria-label="Retrieval practice">
@@ -61,6 +62,13 @@ intro: "Plan for understanding, teach explicitly, check learning and adapt."
 <script>
 (function(){var root=document.getElementById('literacy-recall');if(!root)return;root.querySelectorAll('button[data-mode]').forEach(function(b){b.addEventListener('click',function(){var mode=b.dataset.mode;root.querySelectorAll('button[data-mode]').forEach(function(x){x.setAttribute('aria-pressed',String(x===b));});root.querySelector('#literacy-verbatim').hidden=mode!=='full';root.querySelectorAll('.cue-label').forEach(function(x){x.hidden=mode==='icons';});});});})();
 </script>
+
+<details class="literacy-classroom-example">
+<summary>Classroom example: start with the same number of burgers</summary>
+<p>I begin with two pictured takeaway orders beside each other, both containing two burgers, but with different numbers of portions of chips. One order costs €18 and the other €15. Students can see that the extra €3 pays for the extra portion of chips. I connect that comparison to elimination, then use an original order to find the burger price of €6. Once students can explain that reasoning, I introduce orders where we need to scale one order, then both. We stay in the same chipper, with the same prices, while the mathematical demand increases.</p>
+</details>
+
+<p><strong>Classroom resource:</strong> <a href="https://ronandownes.github.io/apps/algebra/mathematical-literacy/index.html">Open the Mathematical Literacy app for students</a>.</p>
 
 <h2 id="themes">Themes</h2>
 
@@ -160,3 +168,4 @@ Existing evidence notes and suggested examples are linked below. Verify personal
 </script>
 
 [Education home]({{ '/' | relative_url }})
+
